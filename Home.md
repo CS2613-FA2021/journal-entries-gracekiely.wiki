@@ -3,7 +3,7 @@
 
 ## [Python](https://github.com/CS2613-FA2021/journal-entries-gracekiely/wiki/Python)
 
-## [JavaScript]()
+## [JavaScript](https://github.com/CS2613-FA2021/journal-entries-gracekiely/wiki/JavaScript)
 
 ## [Racket]()
 

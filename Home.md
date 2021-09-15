@@ -7,7 +7,7 @@
 
 ## [Racket](https://github.com/CS2613-FA2021/journal-entries-gracekiely/wiki/Racket)
 
-## [Matlab/Octave]()
+## [Matlab/Octave](https://github.com/CS2613-FA2021/journal-entries-gracekiely/wiki/Matlab-and-Octave)
 
 ## [Java]()
 

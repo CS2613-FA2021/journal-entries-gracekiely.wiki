@@ -5,7 +5,7 @@
 
 ## [JavaScript](https://github.com/CS2613-FA2021/journal-entries-gracekiely/wiki/JavaScript)
 
-## [Racket]()
+## [Racket](https://github.com/CS2613-FA2021/journal-entries-gracekiely/wiki/Racket)
 
 ## [Matlab/Octave]()
 

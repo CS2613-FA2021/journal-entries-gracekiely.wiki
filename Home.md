@@ -9,6 +9,6 @@
 
 ## [Matlab/Octave](https://github.com/CS2613-FA2021/journal-entries-gracekiely/wiki/Matlab-and-Octave)
 
-## [Java]()
+## [Java](https://github.com/CS2613-FA2021/journal-entries-gracekiely/wiki/_new)
 
 

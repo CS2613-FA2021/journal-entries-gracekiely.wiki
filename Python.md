@@ -33,11 +33,18 @@ _For Python 3_
 - `+` for addition, `-` for subtraction, and `*` for multiplication
 - Division: `/` performs division and returns a floating-point value, `//` rounds the result down and returns a whole number **OR INT?**
 > `5 / 2` = 2.5, `5 // 2` = 2
+- `**` performs exponentiation
+
+![Arithmetic Operators](https://imgur.com/a/eRKuYO0)
+![Bitwise Operators]()
  
 
 ## References
+- [Think Python ch 1.4](https://greenteapress.com/thinkpython2/thinkpython2.pdf)
+- [Division operators in Python](https://www.educative.io/edpresso/what-are-division-operators-in-python)
 ---
 # Functions
+- Print
 
 ## References
 ---
@@ -58,6 +65,7 @@ _For Python 3_
 ### Print statements:
 - `print('Hello, World!')` or `print("Hello, World!")` print the string _Hello World!_
 - `print(5+2)` prints _7_ (the result of 5 + 2).
+
 
 - Use `'\n'` to print a new line
 - **The default value of the `end` parameter of `print()` in Python is `\n` (like Java's `println()`)**

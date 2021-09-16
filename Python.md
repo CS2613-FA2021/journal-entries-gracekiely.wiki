@@ -34,14 +34,17 @@ _For Python 3_
 - Division: `/` performs division and returns a floating-point value, `//` rounds the result down and returns a whole number **OR INT?**
 > `5 / 2` = 2.5, `5 // 2` = 2
 - `**` performs exponentiation
+- `^` is a bitwise operator that performs XOR
 
-![Arithmetic Operators](https://imgur.com/a/eRKuYO0)
-![Bitwise Operators]()
+![Arithmetic Operators](https://i.imgur.com/P5AAJYVm.png)
+![Bitwise Operators](https://i.imgur.com/f76eFONm.png)
+
  
 
 ## References
 - [Think Python ch 1.4](https://greenteapress.com/thinkpython2/thinkpython2.pdf)
 - [Division operators in Python](https://www.educative.io/edpresso/what-are-division-operators-in-python)
+- [Python Operators](https://www.w3schools.com/python/python_operators.asp)
 ---
 # Functions
 - Print

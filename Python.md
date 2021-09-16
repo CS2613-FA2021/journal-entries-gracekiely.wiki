@@ -9,19 +9,31 @@ The following journal entry is organized as follows:
 6. Object Oriented Programming
 7. Input/output
 8. GUI
-9. Extra Notes
+9. Running and memory
+10. Extra Notes
 
 **ADD MORE TOPICS**
+[Learn about f-strings](https://realpython.com/python-f-strings/)
 
 _For Python 3_
 
 ---
 # Variables
 
+### Data Types
+
+
+### Casting
+
 ## References
 
 ---
 # Arithmetic
+### Operators:
+- `+` for addition, `-` for subtraction, and `*` for multiplication
+- Division: `/` performs division and returns a floating-point value, `//` rounds the result down and returns a whole number **OR INT?**
+> `5 / 2` = 2.5, `5 // 2` = 2
+ 
 
 ## References
 ---
@@ -43,12 +55,20 @@ _For Python 3_
 ---
 # Input/output
 
-### Print statements
-`print('Hello, World!')` prints the text _Hello World!_.
+### Print statements:
+- `print('Hello, World!')` or `print("Hello, World!")` print the string _Hello World!_
+- `print(5+2)` prints _7_ (the result of 5 + 2).
+
+- Use `'\n'` to print a new line
+- **The default value of the `end` parameter of `print()` in Python is `\n` (like Java's `println()`)**
+> To print without a new line:
+> `print("Hello World", end="")`
+
 
 
 ## References
-- [Think Python](https://greenteapress.com/thinkpython2/thinkpython2.pdf)
+- [Think Python textbook](https://greenteapress.com/thinkpython2/thinkpython2.pdf)
+- [Python New Line](https://www.freecodecamp.org/news/python-new-line-and-how-to-python-print-without-a-newline/)
 ---
 # Extra Notes:
 

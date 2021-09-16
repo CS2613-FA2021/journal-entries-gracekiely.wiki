@@ -8,6 +8,7 @@ The following journal entry is organized as follows:
 5. Looping
 6. Object Oriented Programming
 7. Extra Notes
+**ADD MORE TOPICS**
 
 ---
 # Variables

@@ -95,3 +95,16 @@ def __init__(self, hour=0, minute=0, second=0):
 
 - No semicolons
 - Scripting language
+
+### Comments: 
+- `#` before a single-line comment
+- Technically Python doesn't have support for multi-line comments, however multiple single-line comments can be used or we can use a _multi-line string:_
+```Python
+"""
+Example comment
+"""
+
+## References
+[Commenting Python Code](https://stackabuse.com/commenting-python-code/)
+[Python Multi-line Comments](https://dbader.org/blog/python-multiline-comment)
+

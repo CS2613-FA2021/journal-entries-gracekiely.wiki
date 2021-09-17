@@ -47,7 +47,9 @@ _For Python 3_
 - [Python Operators](https://www.w3schools.com/python/python_operators.asp)
 ---
 # Functions
-- Print
+- [print()]()
+- [type()]()
+
 
 ## References
 ---
@@ -60,6 +62,14 @@ _For Python 3_
 ## References
 ---
 # Object Oriented Programming
+
+- The init (initialization) method when an object is instantiated example (from textbook ch 17.5):
+```Python
+def __init__(self, hour=0, minute=0, second=0):
+   self.hour = hour
+   self.minute = minute
+   self.second = second
+```
 
 ## References
 ---

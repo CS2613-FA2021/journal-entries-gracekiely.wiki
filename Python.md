@@ -71,7 +71,19 @@ def __init__(self, hour=0, minute=0, second=0):
    self.second = second
 ```
 
+
+### Inheritance:
+- Inheritance is when we define a new class with little or no modification to an existing class
+- The new **derived (child) class** inherits from the **base (parent) class**
+```
+class BaseClass:
+  Body of base class
+class DerivedClass(BaseClass):
+  Body of derived class
+```
+
 ## References
+- [Python Inheritance](https://www.programiz.com/python-programming/inheritance)
 ---
 # Input/output
 

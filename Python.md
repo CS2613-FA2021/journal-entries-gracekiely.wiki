@@ -106,6 +106,6 @@ Example comment
 ```
 
 ## References
-[Commenting Python Code](https://stackabuse.com/commenting-python-code/)
-[Python Multi-line Comments](https://dbader.org/blog/python-multiline-comment)
+- [Commenting Python Code](https://stackabuse.com/commenting-python-code/)
+- [Python Multi-line Comments](https://dbader.org/blog/python-multiline-comment)
 

@@ -13,6 +13,7 @@ The following journal entry is organized as follows:
 10. Extra Notes
 
 **ADD MORE TOPICS**
+*add lists and dictionaries
 [Learn about f-strings](https://realpython.com/python-f-strings/)
 
 _For Python 3_
@@ -21,7 +22,7 @@ _For Python 3_
 # Variables
 
 ### Data Types
-
+No doubles. float has same precision
 
 ### Casting
 

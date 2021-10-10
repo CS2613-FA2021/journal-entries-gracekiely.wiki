@@ -1,5 +1,10 @@
 # Introduction
 
+[Javascript Matrices](https://mathjs.org/docs/datatypes/matrices.html)
+
+"The forEach() method calls a function once for each element in an array, in order."
+https://www.w3schools.com/jsref/jsref_foreach.asp
+
 ---
 # Syntax and Semantics
 

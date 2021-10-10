@@ -8,6 +8,11 @@ https://www.w3schools.com/jsref/jsref_foreach.asp
 
 map() and console.log
 
+
+"JavaScript functions are executed in the sequence they are called. Not in the sequence they are defined."
+https://www.w3schools.com/js/js_callback.asp
+
+callback
 ---
 # Syntax and Semantics
 

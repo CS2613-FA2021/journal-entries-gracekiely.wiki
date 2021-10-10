@@ -5,6 +5,9 @@
 "The forEach() method calls a function once for each element in an array, in order."
 https://www.w3schools.com/jsref/jsref_foreach.asp
 
+
+map() and console.log
+
 ---
 # Syntax and Semantics
 

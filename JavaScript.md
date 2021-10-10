@@ -18,6 +18,12 @@ ${}
 
 calculating performance time
 https://stackoverflow.com/questions/313893/how-to-measure-time-taken-by-a-function-to-execute
+
+
+
+https://www.techiedelight.com/measure-execution-time-method-javascript/
+
+
 ---
 # Syntax and Semantics
 

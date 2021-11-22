@@ -4,11 +4,40 @@
 ---
 # Syntax and Semantics
 
+### Numbers
+*`7` is the integer 7.
+* `#b111` is 7 in binary.
+* `#x111` is 273 in hexadecimal.
+* `6.02e+23` is a real number.
+* `1/2` is a rational number.
+
+### Arithmetic Operations
+*`(+ 5 4)` gives 9.
+
+
+### Comments
+Single-line comments start with `;`.
+```Racket
+;This is a comment
+;;This is a comment too
+```
+
 ## References
+* https://learnxinyminutes.com/docs/racket/
 ---
 # Data Structures and Libraries
 
+### Libraries
+Libraries in collections can be referenced in the code using `lib` paths:
+```Racket
+#lang racket
+(require (lib "setup/getinfo.rkt")
+         (lib "games/cards/cards.rkt"))
+....
+```
+
 ## References
+* https://docs.racket-lang.org/reference/collects.html
 ---
 # Supported Paradigms
 

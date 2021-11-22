@@ -128,4 +128,7 @@ Modules can import functions from other modules.
 ---
 # Under the Hood
 
+Racket is a dialect of Lisp and a descendant of Scheme.
+
 ## References
+* https://cs.uwaterloo.ca/~plragde/flaneries/TYR/

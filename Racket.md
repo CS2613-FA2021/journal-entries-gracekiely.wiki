@@ -22,9 +22,13 @@
 
 ### Comments
 Single-line comments start with `;`.
+Block comments start with `#|` and end with `|#`.
 ```Racket
 ;This is a comment
 ;;This is a comment too
+
+#|This is a block comment.
+|#
 ```
 
 ## References

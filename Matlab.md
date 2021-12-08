@@ -3,7 +3,18 @@
 ---
 # Syntax and Semantics
 
+
+### Colon Operator
+- `A(:,n)` is the nth column of matrix A.
+- `A(m,:)` is the mth row of matrix A.
+- `A(:,:,p)` is the pth page of three-dimensional array A.
+- `A(:)` reshapes all elements of A into a single column vector. This has no effect if A is already a column vector.
+- `A(:,:)` reshapes all elements of A into a two-dimensional matrix. This has no effect if A is already a matrix or vector.
+- `A(j:k)` uses the vector j:k to index into A and is therefore equivalent to the vector [A(j), A(j+1), ..., A(k)].
+- `A(:,j:k)` includes all subscripts in the first dimension but uses the vector j:k to index in the second dimension. This returns a matrix with columns [A(:,j), A(:,j+1), ..., A(:,k)]
+
 ## References
+- [colon MathWorks](https://www.mathworks.com/help/matlab/ref/colon.html)
 ---
 # Data Structures and Libraries
 

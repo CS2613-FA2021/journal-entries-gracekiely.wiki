@@ -78,6 +78,11 @@ person1.displayName()
 ```
 
 ## References
+- [Object Oriented Programming (OOPs) in MATLAB](https://www.geeksforgeeks.org/object-oriented-programming-oops-in-matlab/)
+- [Declarative and imperative definitions](https://ptolemy.berkeley.edu/eecs20/week3/declarative.html)
+- [Functional Programming Constructs](https://www.mathworks.com/matlabcentral/fileexchange/39735-functional-programming-constructs?s_tid=srchtitle)
+- [MATLAB for beginners](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html#matlab-features)
+- [Why Use Object-Oriented Design](https://www.mathworks.com/help/matlab/matlab_oop/why-use-object-oriented-design.html)
 ---
 # Under the Hood
 

@@ -85,5 +85,8 @@ person1.displayName()
 - [Why Use Object-Oriented Design](https://www.mathworks.com/help/matlab/matlab_oop/why-use-object-oriented-design.html)
 ---
 # Under the Hood
+- `clc` clears all text from the command window
+- `clear` removes all variables from the current workspace, which releases them from the system memory
 
 ## References
+- [MathWorks clc](https://www.mathworks.com/help/matlab/ref/clc.html)
